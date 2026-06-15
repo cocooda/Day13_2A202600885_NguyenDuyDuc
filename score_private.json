@@ -1,0 +1,21 @@
+{
+  "team": "TODO-team-name",
+  "phase": "private",
+  "headline": 63.11,
+  "sub": {
+    "correct": 0.4725,
+    "quality": 0.6257,
+    "error": 0.8,
+    "latency": 0.1174,
+    "cost": 0.0,
+    "drift": 0.7163,
+    "prompt": 0.7182
+  },
+  "diag_f1": 0.493,
+  "n": 80,
+  "n_correct": 33,
+  "judge_mode": "offline",
+  "weights_hash": "e81a8ed58d93",
+  "key_hash": "7e3905b75db0",
+  "sig": "7e1801f5b761ac8494e1ad1297f8b23d94b4533e59063090e79d98a7a680559c"
+}

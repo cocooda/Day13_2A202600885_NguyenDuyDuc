@@ -1,1 +1,7 @@
-{"team": "TODO", "members": [], "notes": ""}
+{
+  "team": "TODO-team-name",
+  "members": [
+    "TODO-member-name"
+  ],
+  "notes": "Gemini-first Observathon submission. Replace placeholders before final submission."
+}
